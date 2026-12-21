@@ -335,7 +335,7 @@
   if (photo) {
     var probe = new Image();
     probe.onerror = function () { photo.style.opacity = "0"; };
-    probe.src = "https://picsum.photos/id/1018/1600/900?grayscale";
+    probe.src = "foto-portofolio.jpeg";
   }
 })();
 
