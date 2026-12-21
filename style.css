@@ -176,17 +176,18 @@ a {
 }
 
 .brand-mark {
-  flex: none;
-  display: grid;
-  place-items: center;
-  width: 30px;
-  height: 30px;
-  border-radius: 9px;
-  border: 1px solid var(--glass-line);
-  background: rgba(255, 255, 255, 0.06);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
+   width: auto;
+  height: auto;
+  padding-right: 10px;
+  margin-right: 2px;
+  border: 0;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 0;
+  background: none;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 0.95rem;
+  font-weight: 500;
   color: var(--accent-soft);
 }
 
@@ -370,19 +371,6 @@ a {
   letter-spacing: 0.02em;
 }
 
-.dot-live {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent-soft);
-  background: var(--accent-soft);
-  box-shadow: 0 0 0 4px rgba(214, 195, 165, 0.16);
-}
-
-@keyframes pulse {
-  0%, 100% { opacity: 1; box-shadow: 0 0 0 4px rgba(214, 195, 165, 0.16); }
-  50% { opacity: 0.55; box-shadow: 0 0 0 8px rgba(214, 195, 165, 0.05); }
-}
 
 .hero-title {
   max-width: 18ch;
@@ -497,16 +485,6 @@ a {
   margin: 0 0 14px;
   font-size: 0.95rem;
   font-weight: 600;
-}
-
-.pulse {
-  flex: none;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent-copper);
-  box-shadow: 0 0 0 4px rgba(200, 141, 92, 0.16);
-  animation: pulse 2.4s ease-in-out infinite;
 }
 
 .mini {
