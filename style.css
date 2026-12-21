@@ -264,7 +264,7 @@ a {
   background-color: #0d1014;
   background-image:
     linear-gradient(90deg, rgba(12, 13, 16, 0.88) 0%, rgba(12, 13, 16, 0.55) 55%, rgba(12, 13, 16, 0.78) 100%),
-    url("foto-portofolio.jpg");
+    url("foto-portofolio.jpeg");
   background-size: cover;
   background-position: 65% 42%;
   opacity: 0.95;

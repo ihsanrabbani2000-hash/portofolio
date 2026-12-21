@@ -335,7 +335,7 @@
   if (photo) {
     var probe = new Image();
     probe.onerror = function () { photo.style.opacity = "0"; };
-    probe.src = "foto-portofolio.jpg";
+    probe.src = "foto-portofolio.jpeg";
   }
 })();
 
