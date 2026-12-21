@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0c0d10" />
+  <meta name="description" content="Portofolio Muhammad Ihsan Rabbani - pelajar Kelas XI di Batam: aplikasi web, keamanan siber/CTF, dan karya tulis ilmiah." />
+  <title>Muhammad Ihsan Rabbani - Portofolio</title>
+  <link rel="preconnect" href="https://picsum.photos" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#top">Lewati ke konten</a>
+
+  <!-- ===== Navbar: kaca #1 ===== -->
+  <header class="topbar glass" id="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">IR</span>
+        <span class="brand-text">Muhammad Ihsan Rabbani</span>
+      </a>
+      <nav class="nav" aria-label="Navigasi utama">
+        <a href="#proyek" data-nav>Proyek</a>
+        <a href="#keahlian" data-nav>Keahlian</a>
+        <a href="#kontak" data-nav>Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Hero: gambar ambient HANYA di blok ini ===== -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-photo"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-beam"></div>
+      <svg class="hero-lines" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" focusable="false">
+        <path d="M-20 470 C 260 380 430 500 700 380 S 1060 250 1240 300" />
+        <path d="M-20 520 C 300 440 470 545 760 445 S 1080 320 1240 360" />
+        <path d="M120 -20 C 220 160 140 300 260 520" />
+      </svg>
+      <svg class="hero-noise" width="100%" height="100%" preserveAspectRatio="none" focusable="false">
+        <filter id="heroGrain">
+          <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="4" stitchTiles="stitch" />
+          <feColorMatrix type="saturate" values="0" />
+        </filter>
+        <rect width="100%" height="100%" filter="url(#heroGrain)" />
+      </svg>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot-live" aria-hidden="true"></span>Pelajar Kelas XI &middot; Batam, Kepulauan Riau</p>
+        <h1 class="hero-title">Membangun web,<br />menjelajah keamanan,<br />menulis riset.</h1>
+        <p class="lead">
+          Saya Muhammad Ihsan Rabbani. Di sela sekolah, saya membuat aplikasi web interaktif,
+          mencatat eksperimen keamanan siber/CTF, dan menyusun karya tulis ilmiah &mdash; semuanya
+          dikerjakan sendiri dari nol sampai jadi.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#proyek">Lihat Proyek</a>
+          <a class="btn" href="#keahlian">Fokus &amp; Keahlian</a>
+          <a class="btn" href="#kontak">Kontak</a>
+        </div>
+      </div>
+
+      <!-- ===== Kartu ringkasan kaca #2: menempel di area hero ===== -->
+      <aside class="glass status-card" aria-label="Ringkasan status">
+        <p class="card-kicker">Status</p>
+        <p class="status-line"><span class="pulse" aria-hidden="true"></span> Terbuka untuk kolaborasi</p>
+        <dl class="mini">
+          <div class="mini-row"><dt>Level</dt><dd>Kelas XI</dd></div>
+          <div class="mini-row"><dt>Kota</dt><dd>Batam</dd></div>
+          <div class="mini-row"><dt>Proyek</dt><dd>3 pilihan</dd></div>
+          <div class="mini-row"><dt>Stack</dt><dd>JS &middot; Python</dd></div>
+        </dl>
+        <button id="copy-hero" class="btn glass-btn btn-sm" type="button">Salin Ringkasan</button>
+      </aside>
+    </div>
+
+    <div class="hero-fade" aria-hidden="true"></div>
+  </section>
+
+  <main class="page">
+    <!-- ===== Proyek: card solid matte ===== -->
+    <section id="proyek" class="section">
+      <div class="section-head">
+        <p class="section-kicker">01 &mdash; Karya</p>
+        <h2>Proyek Pilihan</h2>
+        <p class="section-sub">Tiga hal yang paling menggambarkan cara saya bekerja. Klik kartu untuk detail.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-project="taman-kenangan" tabindex="0" role="button" aria-haspopup="dialog">
+          <p class="card-kicker">Web &middot; Vanilla JS</p>
+          <h3>Taman Kenangan</h3>
+          <p>Web RPG interaktif berbasis HTML, CSS, dan JavaScript dengan kontrol sentuh dan alur cerita surat.</p>
+          <ul class="tags"><li>Vanilla JS</li><li>Game Loop</li><li>Touch UI</li></ul>
+          <span class="card-cta">Lihat detail <span aria-hidden="true">&rarr;</span></span>
+        </article>
+
+        <article class="card" data-project="sentinelscan" tabindex="0" role="button" aria-haspopup="dialog">
+          <p class="card-kicker">Python &middot; Security</p>
+          <h3>SentinelScan &amp; CTF Notes</h3>
+          <p>Catatan analisis cipher, inspeksi endpoint, dan skrip utilitas keamanan berbasis Python.</p>
+          <ul class="tags"><li>Python</li><li>Cipher</li><li>Recon</li></ul>
+          <span class="card-cta">Lihat detail <span aria-hidden="true">&rarr;</span></span>
+        </article>
+
+        <article class="card" data-project="riset-kti" tabindex="0" role="button" aria-haspopup="dialog">
+          <p class="card-kicker">Riset &middot; Menulis</p>
+          <h3>Riset &amp; KTI</h3>
+          <p>Penyusunan karya tulis ilmiah kualitatif beserta struktur presentasi ringkas.</p>
+          <ul class="tags"><li>Research</li><li>KTI</li><li>Presentation</li></ul>
+          <span class="card-cta">Lihat detail <span aria-hidden="true">&rarr;</span></span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Fokus & keahlian: solid matte ===== -->
+    <section id="keahlian" class="section">
+      <div class="section-head">
+        <p class="section-kicker">02 &mdash; Capability</p>
+        <h2>Fokus &amp; Keahlian</h2>
+        <p class="section-sub">Dipelajari otodidak, lalu dipakai langsung di proyek nyata.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card card-plain">
+          <h3>Front-end</h3>
+          <ul class="chips">
+            <li>HTML Semantik</li>
+            <li>CSS Responsif</li>
+            <li>JavaScript</li>
+            <li>Animasi Ringan</li>
+          </ul>
+        </article>
+        <article class="card card-plain">
+          <h3>Security &amp; Tooling</h3>
+          <ul class="chips">
+            <li>Python</li>
+            <li>Analisis Cipher</li>
+            <li>Inspeksi Endpoint</li>
+            <li>CLI &amp; Bash</li>
+          </ul>
+        </article>
+        <article class="card card-plain">
+          <h3>Riset &amp; Proses</h3>
+          <ul class="chips">
+            <li>Karya Tulis Ilmiah</li>
+            <li>Metode Kualitatif</li>
+            <li>Git &amp; Workflow</li>
+            <li>Presentasi</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Kontak: solid matte ===== -->
+    <section id="kontak" class="section">
+      <div class="section-head">
+        <p class="section-kicker">03 &mdash; Connect</p>
+        <h2>Kontak</h2>
+        <p class="section-sub">
+          Terbuka untuk kolaborasi proyek web, latihan CTF bareng, atau diskusi teknis sekolah &amp; riset.
+        </p>
+      </div>
+
+      <div class="card contact-panel">
+        <div class="contact-actions">
+          <button id="copy-note" class="btn glass-btn" type="button">
+            <span class="btn-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+                <rect x="9" y="9" width="11" height="11" rx="2.5" />
+                <path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H6.5A3.5 3.5 0 0 0 3 6.5V12a2.5 2.5 0 0 0 2.5 2.5" />
+              </svg>
+            </span>
+            Salin Ringkasan Profil
+          </button>
+          <span id="copy-status" class="status" role="status" aria-live="polite"></span>
+        </div>
+        <dl class="contact-meta">
+          <div><dt>Basis</dt><dd>Batam, Kepulauan Riau</dd></div>
+          <div><dt>Peran</dt><dd>Web developer &middot; CTF learner &middot; Riset</dd></div>
+          <div><dt>Respons</dt><dd>Cepat via chat sekolah</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; <span id="year">2026</span> Muhammad Ihsan Rabbani &mdash; pelajar Kelas XI, Batam.</p>
+      <a href="#top" class="to-top" data-nav>Kembali ke atas <span aria-hidden="true">&uarr;</span></a>
+    </footer>
+  </main>
+
+  <!-- ===== Modal detail proyek: kaca #3 ===== -->
+  <div class="modal-root" id="project-modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal glass" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-x" type="button" data-close aria-label="Tutup detail proyek">&times;</button>
+      <p class="modal-kicker" id="modal-kicker"></p>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-summary" id="modal-summary"></p>
+      <div class="modal-block">
+        <p class="modal-label">Yang saya kerjakan</p>
+        <ul class="modal-list" id="modal-highlights"></ul>
+      </div>
+      <div class="modal-block">
+        <p class="modal-label">Teknologi</p>
+        <ul class="tags" id="modal-stack"></ul>
+      </div>
+      <div class="modal-foot">
+        <a class="btn primary" href="#kontak" data-close>Hubungi saya</a>
+        <span class="modal-hint">Esc untuk menutup</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
